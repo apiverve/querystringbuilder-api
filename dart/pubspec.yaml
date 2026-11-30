@@ -1,6 +1,6 @@
 name: apiverve_querystringbuilder
 description: "Query String Builder converts JSON objects into properly formatted URL query strings with optional encoding."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/querystringbuilder?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/querystringbuilder-api/tree/main/dart
 
