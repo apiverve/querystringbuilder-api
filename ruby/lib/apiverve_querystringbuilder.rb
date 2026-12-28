@@ -4,6 +4,6 @@ require_relative "apiverve_querystringbuilder/client"
 
 module APIVerve
   module Querystringbuilder
-    VERSION = "1.2.8"
+    VERSION = "1.2.9"
   end
 end
